@@ -1,0 +1,23 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-flask-app
+  title: My Flask Application
+  description: A microservice
+
+  tags:
+    - python
+    - flask
+    - kubernetes
+    - microservice
+
+  links:
+    - url: https://github.com/
+      title: GitHub Repository
+      icon: github
+
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/xiaozu2026
