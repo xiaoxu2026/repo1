@@ -5,6 +5,8 @@ metadata:
   name: my-flask-app
   title: My Flask Application
   description: A microservice
+  annotations:
+    backstage.io/techdocs-ref: value
 
   tags:
     - python
